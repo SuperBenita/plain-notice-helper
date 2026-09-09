@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plain Notice Helper"
+  short_description: "Understand everyday notices with clear, source-backed next steps"
+  default_prompt: "Use $plain-notice-helper to explain this notice and help me understand my next step."
